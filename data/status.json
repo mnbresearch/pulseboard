@@ -2,7 +2,7 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1795987637502,
+ "generatedAt": 1796007049924,
  "overall": "operational",
  "monitors": [
   {
@@ -13,19 +13,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 202,
+   "ms": 332,
    "code": 200,
    "error": null,
-   "checkedAt": 1795987637142,
-   "certDays": 30,
+   "checkedAt": 1796007047331,
+   "certDays": 29,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 180,
-   "p95": 202
+   "p50": 202,
+   "p95": 332
   },
   {
    "id": "crewdeck",
@@ -35,19 +35,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 173,
+   "ms": 391,
    "code": 200,
    "error": null,
-   "checkedAt": 1795987637127,
-   "certDays": 30,
+   "checkedAt": 1796007047402,
+   "certDays": 29,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 183,
-   "p95": 258
+   "p50": 258,
+   "p95": 391
   },
   {
    "id": "github",
@@ -57,19 +57,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 194,
+   "ms": 335,
    "code": 200,
    "error": null,
-   "checkedAt": 1795987637150,
-   "certDays": 59,
+   "checkedAt": 1796007047346,
+   "certDays": 58,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 194,
-   "p95": 328
+   "p50": 328,
+   "p95": 335
   },
   {
    "id": "github-api",
@@ -79,19 +79,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 150,
+   "ms": 194,
    "code": 200,
    "error": null,
-   "checkedAt": 1795987637106,
-   "certDays": 57,
+   "checkedAt": 1796007047206,
+   "certDays": 56,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 97.75280898876404,
-    "d90": 97.75280898876404
+    "d30": 97.77777777777777,
+    "d90": 97.77777777777777
    },
-   "p50": 150,
-   "p95": 183
+   "p50": 183,
+   "p95": 194
   },
   {
    "id": "jsdelivr",
@@ -101,10 +101,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 163,
+   "ms": 154,
    "code": 200,
    "error": null,
-   "checkedAt": 1795987637120,
+   "checkedAt": 1796007047166,
    "certDays": 159,
    "uptime": {
     "d1": 100,
@@ -112,7 +112,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 109,
+   "p50": 154,
    "p95": 163
   },
   {
@@ -123,18 +123,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 153,
+   "ms": 129,
    "code": 200,
    "error": null,
-   "checkedAt": 1795987637111,
-   "certDays": 90,
+   "checkedAt": 1796007047142,
+   "certDays": 89,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 108,
+   "p50": 129,
    "p95": 153
   },
   {
@@ -145,19 +145,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 332,
+   "ms": 939,
    "code": 200,
    "error": null,
-   "checkedAt": 1795987637290,
-   "certDays": 12,
+   "checkedAt": 1796007047953,
+   "certDays": 11,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 91.01123595505618,
-    "d90": 91.01123595505618
+    "d30": 91.11111111111111,
+    "d90": 91.11111111111111
    },
-   "p50": 549,
-   "p95": 806
+   "p50": 806,
+   "p95": 939
   },
   {
    "id": "eonet",
@@ -167,10 +167,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 329,
+   "ms": 2662,
    "code": 200,
    "error": null,
-   "checkedAt": 1795987637288,
+   "checkedAt": 1796007049676,
    "certDays": 78,
    "uptime": {
     "d1": 100,
@@ -178,8 +178,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 427,
-   "p95": 449
+   "p50": 449,
+   "p95": 2662
   },
   {
    "id": "cloudflare-dns",
@@ -189,10 +189,10 @@
    "type": "tcp",
    "state": "up",
    "ok": true,
-   "ms": 8,
+   "ms": 14,
    "code": 0,
    "error": null,
-   "checkedAt": 1795987636968,
+   "checkedAt": 1796007047029,
    "certDays": null,
    "uptime": {
     "d1": 100,
@@ -200,8 +200,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 10,
-   "p95": 11
+   "p50": 11,
+   "p95": 14
   }
  ]
 }
