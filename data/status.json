@@ -2,8 +2,8 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1796375965660,
- "overall": "operational",
+ "generatedAt": 1796407698322,
+ "overall": "degraded",
  "monitors": [
   {
    "id": "argus",
@@ -13,10 +13,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 107,
+   "ms": 196,
    "code": 200,
    "error": null,
-   "checkedAt": 1796375964151,
+   "checkedAt": 1796407692616,
    "certDays": 25,
    "uptime": {
     "d1": 100,
@@ -24,8 +24,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 175,
-   "p95": 175
+   "p50": 196,
+   "p95": 196
   },
   {
    "id": "crewdeck",
@@ -35,10 +35,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 88,
+   "ms": 170,
    "code": 200,
    "error": null,
-   "checkedAt": 1796375964150,
+   "checkedAt": 1796407692609,
    "certDays": 25,
    "uptime": {
     "d1": 100,
@@ -46,8 +46,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 159,
-   "p95": 159
+   "p50": 170,
+   "p95": 170
   },
   {
    "id": "github",
@@ -57,10 +57,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 73,
+   "ms": 301,
    "code": 200,
    "error": null,
-   "checkedAt": 1796375964136,
+   "checkedAt": 1796407692740,
    "certDays": 54,
    "uptime": {
     "d1": 100,
@@ -68,8 +68,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 73,
-   "p95": 73
+   "p50": 301,
+   "p95": 301
   },
   {
    "id": "github-api",
@@ -79,19 +79,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 64,
+   "ms": 169,
    "code": 200,
    "error": null,
-   "checkedAt": 1796375964129,
+   "checkedAt": 1796407692610,
    "certDays": 52,
    "uptime": {
     "d1": 100,
     "d7": 93.75,
-    "d30": 96.875,
-    "d90": 96.875
+    "d30": 96.90721649484536,
+    "d90": 96.90721649484536
    },
-   "p50": 64,
-   "p95": 64
+   "p50": 169,
+   "p95": 169
   },
   {
    "id": "jsdelivr",
@@ -101,19 +101,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 77,
+   "ms": 183,
    "code": 200,
    "error": null,
-   "checkedAt": 1796375964143,
-   "certDays": 149,
+   "checkedAt": 1796407692624,
+   "certDays": 154,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 299,
-   "p95": 299
+   "p50": 183,
+   "p95": 183
   },
   {
    "id": "usgs",
@@ -123,10 +123,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 159,
+   "ms": 136,
    "code": 200,
    "error": null,
-   "checkedAt": 1796375964225,
+   "checkedAt": 1796407692579,
    "certDays": 85,
    "uptime": {
     "d1": 100,
@@ -145,19 +145,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 451,
+   "ms": 1050,
    "code": 200,
    "error": null,
-   "checkedAt": 1796375964518,
+   "checkedAt": 1796407693493,
    "certDays": 7,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 91.66666666666666,
-    "d90": 91.66666666666666
+    "d30": 91.75257731958763,
+    "d90": 91.75257731958763
    },
-   "p50": 451,
-   "p95": 451
+   "p50": 1050,
+   "p95": 1050
   },
   {
    "id": "eonet",
@@ -165,12 +165,12 @@
    "group": "Data sources",
    "url": "https://eonet.gsfc.nasa.gov/api/v3/categories",
    "type": "http",
-   "state": "up",
+   "state": "degraded",
    "ok": true,
-   "ms": 1466,
+   "ms": 5366,
    "code": 200,
    "error": null,
-   "checkedAt": 1796375965534,
+   "checkedAt": 1796407697811,
    "certDays": 73,
    "uptime": {
     "d1": 100,
@@ -178,8 +178,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 1897,
-   "p95": 1897
+   "p50": 5366,
+   "p95": 5366
   },
   {
    "id": "cloudflare-dns",
@@ -189,10 +189,10 @@
    "type": "tcp",
    "state": "up",
    "ok": true,
-   "ms": 4,
+   "ms": 24,
    "code": 0,
    "error": null,
-   "checkedAt": 1796375964074,
+   "checkedAt": 1796407692470,
    "certDays": null,
    "uptime": {
     "d1": 100,
@@ -200,8 +200,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 7,
-   "p95": 7
+   "p50": 24,
+   "p95": 24
   }
  ]
 }
