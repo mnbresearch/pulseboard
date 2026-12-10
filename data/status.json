@@ -2,8 +2,8 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1796857219179,
- "overall": "degraded",
+ "generatedAt": 1796900984656,
+ "overall": "operational",
  "monitors": [
   {
    "id": "argus",
@@ -13,19 +13,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 140,
+   "ms": 132,
    "code": 200,
    "error": null,
-   "checkedAt": 1796857213526,
-   "certDays": 79,
+   "checkedAt": 1796900984293,
+   "certDays": 78,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 164,
-   "p95": 234
+   "p50": 140,
+   "p95": 140
   },
   {
    "id": "crewdeck",
@@ -35,19 +35,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 106,
+   "ms": 120,
    "code": 200,
    "error": null,
-   "checkedAt": 1796857213514,
-   "certDays": 79,
+   "checkedAt": 1796900984299,
+   "certDays": 78,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 196,
-   "p95": 200
+   "p50": 120,
+   "p95": 120
   },
   {
    "id": "github",
@@ -57,19 +57,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 138,
+   "ms": 131,
    "code": 200,
    "error": null,
-   "checkedAt": 1796857213548,
-   "certDays": 49,
+   "checkedAt": 1796900984311,
+   "certDays": 48,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 199,
-   "p95": 271
+   "p50": 138,
+   "p95": 138
   },
   {
    "id": "github-api",
@@ -82,16 +82,16 @@
    "ms": 98,
    "code": 200,
    "error": null,
-   "checkedAt": 1796857213509,
-   "certDays": 47,
+   "checkedAt": 1796900984279,
+   "certDays": 46,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 96.80851063829788,
-    "d90": 97.2972972972973
+    "d30": 96.73913043478261,
+    "d90": 97.32142857142857
    },
-   "p50": 166,
-   "p95": 172
+   "p50": 98,
+   "p95": 98
   },
   {
    "id": "jsdelivr",
@@ -101,19 +101,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 74,
+   "ms": 78,
    "code": 200,
    "error": null,
-   "checkedAt": 1796857213486,
-   "certDays": 144,
+   "checkedAt": 1796900984260,
+   "certDays": 143,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 100,
-   "p95": 245
+   "p50": 78,
+   "p95": 78
   },
   {
    "id": "usgs",
@@ -123,11 +123,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 132,
+   "ms": 99,
    "code": 200,
    "error": null,
-   "checkedAt": 1796857213546,
-   "certDays": 80,
+   "checkedAt": 1796900984282,
+   "certDays": 79,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -135,7 +135,7 @@
     "d90": 100
    },
    "p50": 132,
-   "p95": 193
+   "p95": 132
   },
   {
    "id": "celestrak",
@@ -143,20 +143,20 @@
    "group": "Data sources",
    "url": "https://celestrak.org/",
    "type": "http",
-   "state": "degraded",
+   "state": "up",
    "ok": true,
-   "ms": 5199,
+   "ms": 276,
    "code": 200,
    "error": null,
-   "checkedAt": 1796857218614,
-   "certDays": 129,
+   "checkedAt": 1796900984460,
+   "certDays": 128,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 92.5531914893617,
-    "d90": 92.7927927927928
+    "d30": 92.3913043478261,
+    "d90": 92.85714285714286
    },
-   "p50": 1051,
+   "p50": 5199,
    "p95": 5199
   },
   {
@@ -167,18 +167,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 507,
+   "ms": 227,
    "code": 200,
    "error": null,
-   "checkedAt": 1796857213922,
-   "certDays": 68,
+   "checkedAt": 1796900984412,
+   "certDays": 67,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 387,
+   "p50": 507,
    "p95": 507
   },
   {
@@ -192,7 +192,7 @@
    "ms": 5,
    "code": 0,
    "error": null,
-   "checkedAt": 1796857213422,
+   "checkedAt": 1796900984191,
    "certDays": null,
    "uptime": {
     "d1": 100,
@@ -201,7 +201,7 @@
     "d90": 100
    },
    "p50": 5,
-   "p95": 20
+   "p95": 5
   }
  ]
 }
