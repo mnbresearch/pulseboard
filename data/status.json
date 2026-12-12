@@ -2,8 +2,8 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1797023167805,
- "overall": "degraded",
+ "generatedAt": 1797073159395,
+ "overall": "operational",
  "monitors": [
   {
    "id": "argus",
@@ -13,11 +13,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 178,
+   "ms": 150,
    "code": 200,
    "error": null,
-   "checkedAt": 1797023162556,
-   "certDays": 77,
+   "checkedAt": 1797073157828,
+   "certDays": 76,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -35,19 +35,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 162,
+   "ms": 132,
    "code": 200,
    "error": null,
-   "checkedAt": 1797023162555,
-   "certDays": 77,
+   "checkedAt": 1797073157825,
+   "certDays": 76,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 370,
-   "p95": 370
+   "p50": 162,
+   "p95": 162
   },
   {
    "id": "github",
@@ -57,19 +57,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 224,
+   "ms": 114,
    "code": 200,
    "error": null,
-   "checkedAt": 1797023162619,
-   "certDays": 47,
+   "checkedAt": 1797073157808,
+   "certDays": 46,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 328,
-   "p95": 328
+   "p50": 224,
+   "p95": 224
   },
   {
    "id": "github-api",
@@ -79,19 +79,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 157,
+   "ms": 141,
    "code": 200,
    "error": null,
-   "checkedAt": 1797023162552,
-   "certDays": 45,
+   "checkedAt": 1797073157836,
+   "certDays": 44,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 96.66666666666667,
-    "d90": 97.36842105263158
+    "d30": 96.55172413793103,
+    "d90": 97.3913043478261
    },
-   "p50": 182,
-   "p95": 182
+   "p50": 157,
+   "p95": 157
   },
   {
    "id": "jsdelivr",
@@ -101,19 +101,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 159,
+   "ms": 93,
    "code": 200,
    "error": null,
-   "checkedAt": 1797023162555,
-   "certDays": 142,
+   "checkedAt": 1797073157789,
+   "certDays": 147,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 311,
-   "p95": 311
+   "p50": 159,
+   "p95": 159
   },
   {
    "id": "usgs",
@@ -123,11 +123,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 198,
+   "ms": 134,
    "code": 200,
    "error": null,
-   "checkedAt": 1797023162595,
-   "certDays": 78,
+   "checkedAt": 1797073157830,
+   "certDays": 77,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -143,18 +143,18 @@
    "group": "Data sources",
    "url": "https://celestrak.org/",
    "type": "http",
-   "state": "degraded",
+   "state": "up",
    "ok": true,
-   "ms": 5092,
+   "ms": 136,
    "code": 200,
    "error": null,
-   "checkedAt": 1797023167489,
-   "certDays": 127,
+   "checkedAt": 1797073157833,
+   "certDays": 126,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 93.33333333333333,
-    "d90": 92.98245614035088
+    "d30": 93.10344827586206,
+    "d90": 93.04347826086956
    },
    "p50": 5092,
    "p95": 5092
@@ -167,11 +167,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 2101,
+   "ms": 1460,
    "code": 200,
    "error": null,
-   "checkedAt": 1797023164500,
-   "certDays": 66,
+   "checkedAt": 1797073159158,
+   "certDays": 65,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -189,10 +189,10 @@
    "type": "tcp",
    "state": "up",
    "ok": true,
-   "ms": 6,
+   "ms": 7,
    "code": 0,
    "error": null,
-   "checkedAt": 1797023162405,
+   "checkedAt": 1797073157706,
    "certDays": null,
    "uptime": {
     "d1": 100,
@@ -200,8 +200,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 11,
-   "p95": 11
+   "p50": 7,
+   "p95": 7
   }
  ]
 }
