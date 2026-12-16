@@ -2,7 +2,7 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1797372855076,
+ "generatedAt": 1797414674111,
  "overall": "degraded",
  "monitors": [
   {
@@ -13,19 +13,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 185,
+   "ms": 255,
    "code": 200,
    "error": null,
-   "checkedAt": 1797372847484,
-   "certDays": 73,
+   "checkedAt": 1797414652358,
+   "certDays": 72,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 188,
-   "p95": 188
+   "p50": 255,
+   "p95": 255
   },
   {
    "id": "crewdeck",
@@ -35,19 +35,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 155,
+   "ms": 225,
    "code": 200,
    "error": null,
-   "checkedAt": 1797372847473,
-   "certDays": 73,
+   "checkedAt": 1797414652393,
+   "certDays": 72,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 160,
-   "p95": 160
+   "p50": 225,
+   "p95": 225
   },
   {
    "id": "github",
@@ -57,11 +57,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 318,
+   "ms": 306,
    "code": 200,
    "error": null,
-   "checkedAt": 1797372847637,
-   "certDays": 43,
+   "checkedAt": 1797414652475,
+   "certDays": 42,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -79,19 +79,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 172,
+   "ms": 184,
    "code": 200,
    "error": null,
-   "checkedAt": 1797372847492,
-   "certDays": 41,
+   "checkedAt": 1797414652355,
+   "certDays": 40,
    "uptime": {
-    "d1": 50,
-    "d7": 91.66666666666666,
-    "d30": 95,
-    "d90": 96.66666666666667
+    "d1": 100,
+    "d7": 90.9090909090909,
+    "d30": 94.8051948051948,
+    "d90": 96.69421487603306
    },
-   "p50": 172,
-   "p95": 172
+   "p50": 184,
+   "p95": 184
   },
   {
    "id": "jsdelivr",
@@ -101,11 +101,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 434,
+   "ms": 150,
    "code": 200,
    "error": null,
-   "checkedAt": 1797372847754,
-   "certDays": 143,
+   "checkedAt": 1797414652322,
+   "certDays": 137,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -123,19 +123,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 81,
+   "ms": 154,
    "code": 200,
    "error": null,
-   "checkedAt": 1797372847402,
-   "certDays": 74,
+   "checkedAt": 1797414652328,
+   "certDays": 73,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 81,
-   "p95": 81
+   "p50": 154,
+   "p95": 154
   },
   {
    "id": "celestrak",
@@ -145,19 +145,19 @@
    "type": "http",
    "state": "degraded",
    "ok": true,
-   "ms": 7326,
+   "ms": 9550,
    "code": 200,
    "error": null,
-   "checkedAt": 1797372854649,
-   "certDays": 123,
+   "checkedAt": 1797414673728,
+   "certDays": 122,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 95,
-    "d90": 93.33333333333333
+    "d30": 96.1038961038961,
+    "d90": 93.38842975206612
    },
-   "p50": 7326,
-   "p95": 7326
+   "p50": 9550,
+   "p95": 9550
   },
   {
    "id": "eonet",
@@ -167,19 +167,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 437,
+   "ms": 364,
    "code": 200,
    "error": null,
-   "checkedAt": 1797372847760,
-   "certDays": 62,
+   "checkedAt": 1797414652541,
+   "certDays": 61,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 464,
-   "p95": 464
+   "p50": 437,
+   "p95": 437
   },
   {
    "id": "cloudflare-dns",
@@ -189,10 +189,10 @@
    "type": "tcp",
    "state": "up",
    "ok": true,
-   "ms": 11,
+   "ms": 20,
    "code": 0,
    "error": null,
-   "checkedAt": 1797372847336,
+   "checkedAt": 1797414652198,
    "certDays": null,
    "uptime": {
     "d1": 100,
@@ -200,8 +200,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 11,
-   "p95": 11
+   "p50": 20,
+   "p95": 20
   }
  ]
 }
