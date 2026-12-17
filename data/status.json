@@ -2,7 +2,7 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1797516789994,
+ "generatedAt": 1797534000046,
  "overall": "operational",
  "monitors": [
   {
@@ -13,10 +13,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 245,
+   "ms": 161,
    "code": 200,
    "error": null,
-   "checkedAt": 1797516789486,
+   "checkedAt": 1797533999716,
    "certDays": 71,
    "uptime": {
     "d1": 100,
@@ -24,7 +24,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 200,
+   "p50": 193,
    "p95": 245
   },
   {
@@ -35,10 +35,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 194,
+   "ms": 230,
    "code": 200,
    "error": null,
-   "checkedAt": 1797516789451,
+   "checkedAt": 1797533999800,
    "certDays": 71,
    "uptime": {
     "d1": 100,
@@ -47,7 +47,7 @@
     "d90": 100
    },
    "p50": 194,
-   "p95": 227
+   "p95": 230
   },
   {
    "id": "github",
@@ -57,10 +57,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 114,
+   "ms": 207,
    "code": 200,
    "error": null,
-   "checkedAt": 1797516789372,
+   "checkedAt": 1797533999779,
    "certDays": 41,
    "uptime": {
     "d1": 100,
@@ -79,18 +79,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 92,
+   "ms": 99,
    "code": 200,
    "error": null,
-   "checkedAt": 1797516789351,
+   "checkedAt": 1797533999671,
    "certDays": 39,
    "uptime": {
     "d1": 100,
-    "d7": 92.3076923076923,
-    "d30": 96.15384615384616,
-    "d90": 96.8
+    "d7": 92.85714285714286,
+    "d30": 96.20253164556962,
+    "d90": 96.82539682539682
    },
-   "p50": 137,
+   "p50": 131,
    "p95": 178
   },
   {
@@ -101,18 +101,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 176,
+   "ms": 85,
    "code": 200,
    "error": null,
-   "checkedAt": 1797516789436,
-   "certDays": 141,
+   "checkedAt": 1797533999658,
+   "certDays": 136,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 204,
+   "p50": 180,
    "p95": 221
   },
   {
@@ -123,10 +123,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 128,
+   "ms": 95,
    "code": 200,
    "error": null,
-   "checkedAt": 1797516789389,
+   "checkedAt": 1797533999669,
    "certDays": 72,
    "uptime": {
     "d1": 100,
@@ -134,7 +134,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 144,
+   "p50": 128,
    "p95": 198
   },
   {
@@ -145,16 +145,16 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 130,
+   "ms": 273,
    "code": 200,
    "error": null,
-   "checkedAt": 1797516789392,
+   "checkedAt": 1797533999848,
    "certDays": 121,
    "uptime": {
-    "d1": 75,
-    "d7": 92.3076923076923,
-    "d30": 94.87179487179486,
-    "d90": 92.80000000000001
+    "d1": 80,
+    "d7": 92.85714285714286,
+    "d30": 94.9367088607595,
+    "d90": 92.85714285714286
    },
    "p50": 336,
    "p95": 346
@@ -167,10 +167,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 467,
+   "ms": 306,
    "code": 200,
    "error": null,
-   "checkedAt": 1797516789729,
+   "checkedAt": 1797533999881,
    "certDays": 60,
    "uptime": {
     "d1": 100,
@@ -178,7 +178,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 467,
+   "p50": 417,
    "p95": 2038
   },
   {
@@ -189,10 +189,10 @@
    "type": "tcp",
    "state": "up",
    "ok": true,
-   "ms": 7,
+   "ms": 9,
    "code": 0,
    "error": null,
-   "checkedAt": 1797516789270,
+   "checkedAt": 1797533999585,
    "certDays": null,
    "uptime": {
     "d1": 100,
@@ -200,7 +200,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 18,
+   "p50": 12,
    "p95": 23
   }
  ]
