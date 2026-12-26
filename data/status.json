@@ -2,8 +2,8 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1798240923686,
- "overall": "degraded",
+ "generatedAt": 1798254551311,
+ "overall": "operational",
  "monitors": [
   {
    "id": "argus",
@@ -13,11 +13,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 244,
+   "ms": 172,
    "code": 200,
    "error": null,
-   "checkedAt": 1798240915060,
-   "certDays": 63,
+   "checkedAt": 1798254550566,
+   "certDays": 62,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -35,11 +35,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 161,
+   "ms": 126,
    "code": 200,
    "error": null,
-   "checkedAt": 1798240914996,
-   "certDays": 63,
+   "checkedAt": 1798254550547,
+   "certDays": 62,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -57,16 +57,16 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 183,
+   "ms": 105,
    "code": 200,
    "error": null,
-   "checkedAt": 1798240915019,
-   "certDays": 33,
+   "checkedAt": 1798254550527,
+   "certDays": 32,
    "uptime": {
     "d1": 100,
     "d7": 96.875,
-    "d30": 98.9010989010989,
-    "d90": 99.39024390243902
+    "d30": 98.87640449438202,
+    "d90": 99.39393939393939
    },
    "p50": 183,
    "p95": 394
@@ -79,16 +79,16 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 133,
+   "ms": 99,
    "code": 200,
    "error": null,
-   "checkedAt": 1798240914971,
-   "certDays": 31,
+   "checkedAt": 1798254550522,
+   "certDays": 89,
    "uptime": {
     "d1": 100,
     "d7": 90.625,
-    "d30": 94.5054945054945,
-    "d90": 95.73170731707317
+    "d30": 94.3820224719101,
+    "d90": 95.75757575757575
    },
    "p50": 133,
    "p95": 251
@@ -101,18 +101,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 105,
+   "ms": 161,
    "code": 200,
    "error": null,
-   "checkedAt": 1798240914943,
-   "certDays": 133,
+   "checkedAt": 1798254550586,
+   "certDays": 127,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 112,
+   "p50": 161,
    "p95": 335
   },
   {
@@ -123,18 +123,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 153,
+   "ms": 159,
    "code": 200,
    "error": null,
-   "checkedAt": 1798240914993,
-   "certDays": 64,
+   "checkedAt": 1798254550585,
+   "certDays": 63,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 117,
+   "p50": 153,
    "p95": 240
   },
   {
@@ -145,16 +145,16 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 340,
+   "ms": 335,
    "code": 200,
    "error": null,
-   "checkedAt": 1798240915181,
-   "certDays": 113,
+   "checkedAt": 1798254550761,
+   "certDays": 112,
    "uptime": {
     "d1": 80,
     "d7": 87.5,
-    "d30": 94.5054945054945,
-    "d90": 92.07317073170732
+    "d30": 94.3820224719101,
+    "d90": 92.12121212121212
    },
    "p50": 340,
    "p95": 344
@@ -165,18 +165,18 @@
    "group": "Data sources",
    "url": "https://eonet.gsfc.nasa.gov/api/v3/categories",
    "type": "http",
-   "state": "degraded",
+   "state": "up",
    "ok": true,
-   "ms": 8702,
+   "ms": 216,
    "code": 200,
    "error": null,
-   "checkedAt": 1798240923544,
+   "checkedAt": 1798254550643,
    "certDays": 52,
    "uptime": {
     "d1": 100,
     "d7": 93.75,
-    "d30": 96.7032967032967,
-    "d90": 98.17073170731707
+    "d30": 96.62921348314607,
+    "d90": 98.18181818181819
    },
    "p50": 1599,
    "p95": 8702
@@ -189,10 +189,10 @@
    "type": "tcp",
    "state": "up",
    "ok": true,
-   "ms": 10,
+   "ms": 8,
    "code": 0,
    "error": null,
-   "checkedAt": 1798240914853,
+   "checkedAt": 1798254550436,
    "certDays": null,
    "uptime": {
     "d1": 100,
