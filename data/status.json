@@ -2,7 +2,7 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1798254551311,
+ "generatedAt": 1798278485086,
  "overall": "operational",
  "monitors": [
   {
@@ -13,10 +13,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 172,
+   "ms": 211,
    "code": 200,
    "error": null,
-   "checkedAt": 1798254550566,
+   "checkedAt": 1798278483528,
    "certDays": 62,
    "uptime": {
     "d1": 100,
@@ -25,7 +25,7 @@
     "d90": 100
    },
    "p50": 193,
-   "p95": 307
+   "p95": 244
   },
   {
    "id": "crewdeck",
@@ -35,10 +35,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 126,
+   "ms": 175,
    "code": 200,
    "error": null,
-   "checkedAt": 1798254550547,
+   "checkedAt": 1798278483519,
    "certDays": 62,
    "uptime": {
     "d1": 100,
@@ -47,7 +47,7 @@
     "d90": 100
    },
    "p50": 161,
-   "p95": 240
+   "p95": 175
   },
   {
    "id": "github",
@@ -57,19 +57,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 105,
+   "ms": 94,
    "code": 200,
    "error": null,
-   "checkedAt": 1798254550527,
+   "checkedAt": 1798278483440,
    "certDays": 32,
    "uptime": {
     "d1": 100,
     "d7": 96.875,
-    "d30": 98.87640449438202,
-    "d90": 99.39393939393939
+    "d30": 98.88888888888889,
+    "d90": 99.3975903614458
    },
-   "p50": 183,
-   "p95": 394
+   "p50": 124,
+   "p95": 343
   },
   {
    "id": "github-api",
@@ -79,19 +79,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 99,
+   "ms": 83,
    "code": 200,
    "error": null,
-   "checkedAt": 1798254550522,
+   "checkedAt": 1798278483430,
    "certDays": 89,
    "uptime": {
     "d1": 100,
     "d7": 90.625,
-    "d30": 94.3820224719101,
-    "d90": 95.75757575757575
+    "d30": 94.44444444444444,
+    "d90": 95.78313253012048
    },
-   "p50": 133,
-   "p95": 251
+   "p50": 99,
+   "p95": 191
   },
   {
    "id": "jsdelivr",
@@ -101,10 +101,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 161,
+   "ms": 147,
    "code": 200,
    "error": null,
-   "checkedAt": 1798254550586,
+   "checkedAt": 1798278483495,
    "certDays": 127,
    "uptime": {
     "d1": 100,
@@ -112,7 +112,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 161,
+   "p50": 147,
    "p95": 335
   },
   {
@@ -123,10 +123,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 159,
+   "ms": 126,
    "code": 200,
    "error": null,
-   "checkedAt": 1798254550585,
+   "checkedAt": 1798278483475,
    "certDays": 63,
    "uptime": {
     "d1": 100,
@@ -134,8 +134,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 153,
-   "p95": 240
+   "p50": 126,
+   "p95": 159
   },
   {
    "id": "celestrak",
@@ -145,19 +145,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 335,
+   "ms": 514,
    "code": 200,
    "error": null,
-   "checkedAt": 1798254550761,
+   "checkedAt": 1798278483864,
    "certDays": 112,
    "uptime": {
     "d1": 80,
     "d7": 87.5,
-    "d30": 94.3820224719101,
-    "d90": 92.12121212121212
+    "d30": 94.44444444444444,
+    "d90": 92.16867469879519
    },
    "p50": 340,
-   "p95": 344
+   "p95": 514
   },
   {
    "id": "eonet",
@@ -167,16 +167,16 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 216,
+   "ms": 795,
    "code": 200,
    "error": null,
-   "checkedAt": 1798254550643,
-   "certDays": 52,
+   "checkedAt": 1798278484146,
+   "certDays": 51,
    "uptime": {
     "d1": 100,
     "d7": 93.75,
-    "d30": 96.62921348314607,
-    "d90": 98.18181818181819
+    "d30": 96.66666666666667,
+    "d90": 98.19277108433735
    },
    "p50": 1599,
    "p95": 8702
@@ -192,7 +192,7 @@
    "ms": 8,
    "code": 0,
    "error": null,
-   "checkedAt": 1798254550436,
+   "checkedAt": 1798278483359,
    "certDays": null,
    "uptime": {
     "d1": 100,
@@ -200,8 +200,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 10,
-   "p95": 38
+   "p50": 8,
+   "p95": 11
   }
  ]
 }
