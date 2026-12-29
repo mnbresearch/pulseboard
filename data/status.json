@@ -2,8 +2,8 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1798478313727,
- "overall": "partial",
+ "generatedAt": 1798506540715,
+ "overall": "operational",
  "monitors": [
   {
    "id": "argus",
@@ -13,11 +13,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 93,
+   "ms": 221,
    "code": 200,
    "error": null,
-   "checkedAt": 1798478311732,
-   "certDays": 60,
+   "checkedAt": 1798506537183,
+   "certDays": 59,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -25,7 +25,7 @@
     "d90": 100
    },
    "p50": 188,
-   "p95": 289
+   "p95": 221
   },
   {
    "id": "crewdeck",
@@ -35,11 +35,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 81,
+   "ms": 285,
    "code": 200,
    "error": null,
-   "checkedAt": 1798478311737,
-   "certDays": 60,
+   "checkedAt": 1798506537270,
+   "certDays": 59,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -47,7 +47,7 @@
     "d90": 100
    },
    "p50": 178,
-   "p95": 188
+   "p95": 285
   },
   {
    "id": "github",
@@ -57,19 +57,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 58,
+   "ms": 305,
    "code": 200,
    "error": null,
-   "checkedAt": 1798478311716,
-   "certDays": 89,
+   "checkedAt": 1798506537290,
+   "certDays": 88,
    "uptime": {
     "d1": 100,
     "d7": 96.66666666666667,
-    "d30": 98.93617021276596,
-    "d90": 99.43181818181817
+    "d30": 98.9010989010989,
+    "d90": 99.43502824858757
    },
-   "p50": 217,
-   "p95": 240
+   "p50": 240,
+   "p95": 305
   },
   {
    "id": "github-api",
@@ -77,21 +77,21 @@
    "group": "Platforms",
    "url": "https://api.github.com/zen",
    "type": "http",
-   "state": "down",
-   "ok": false,
-   "ms": 39,
-   "code": 403,
-   "error": "HTTP 403",
-   "checkedAt": 1798478313709,
-   "certDays": 87,
+   "state": "up",
+   "ok": true,
+   "ms": 187,
+   "code": 200,
+   "error": null,
+   "checkedAt": 1798506537174,
+   "certDays": 86,
    "uptime": {
-    "d1": 75,
+    "d1": 66.66666666666666,
     "d7": 90,
-    "d30": 92.5531914893617,
-    "d90": 94.88636363636364
+    "d30": 92.3076923076923,
+    "d90": 94.91525423728814
    },
-   "p50": 148,
-   "p95": 191
+   "p50": 187,
+   "p95": 187
   },
   {
    "id": "jsdelivr",
@@ -101,19 +101,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 52,
+   "ms": 181,
    "code": 200,
    "error": null,
-   "checkedAt": 1798478311711,
-   "certDays": 125,
+   "checkedAt": 1798506537169,
+   "certDays": 124,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 96,
-   "p95": 108
+   "p50": 108,
+   "p95": 181
   },
   {
    "id": "usgs",
@@ -123,11 +123,11 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 49,
+   "ms": 204,
    "code": 200,
    "error": null,
-   "checkedAt": 1798478311710,
-   "certDays": 61,
+   "checkedAt": 1798506537194,
+   "certDays": 60,
    "uptime": {
     "d1": 100,
     "d7": 100,
@@ -135,7 +135,7 @@
     "d90": 100
    },
    "p50": 132,
-   "p95": 136
+   "p95": 204
   },
   {
    "id": "celestrak",
@@ -145,18 +145,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 735,
+   "ms": 670,
    "code": 200,
    "error": null,
-   "checkedAt": 1798478312396,
-   "certDays": 110,
+   "checkedAt": 1798506537661,
+   "certDays": 109,
    "uptime": {
     "d1": 100,
     "d7": 93.33333333333333,
-    "d30": 94.68085106382979,
-    "d90": 92.61363636363636
+    "d30": 94.5054945054945,
+    "d90": 92.65536723163842
    },
-   "p50": 853,
+   "p50": 735,
    "p95": 2019
   },
   {
@@ -167,19 +167,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 92,
+   "ms": 3505,
    "code": 200,
    "error": null,
-   "checkedAt": 1798478311754,
+   "checkedAt": 1798506540497,
    "certDays": 49,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 96.80851063829788,
-    "d90": 98.29545454545455
+    "d30": 96.7032967032967,
+    "d90": 98.30508474576271
    },
-   "p50": 490,
-   "p95": 997
+   "p50": 997,
+   "p95": 3505
   },
   {
    "id": "cloudflare-dns",
@@ -189,10 +189,10 @@
    "type": "tcp",
    "state": "up",
    "ok": true,
-   "ms": 9,
+   "ms": 41,
    "code": 0,
    "error": null,
-   "checkedAt": 1798478311671,
+   "checkedAt": 1798506537035,
    "certDays": null,
    "uptime": {
     "d1": 100,
@@ -201,7 +201,7 @@
     "d90": 100
    },
    "p50": 9,
-   "p95": 9
+   "p95": 41
   }
  ]
 }
