@@ -2,8 +2,8 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1798598920297,
- "overall": "degraded",
+ "generatedAt": 1798624668064,
+ "overall": "partial",
  "monitors": [
   {
    "id": "argus",
@@ -13,10 +13,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 178,
+   "ms": 153,
    "code": 200,
    "error": null,
-   "checkedAt": 1798598908168,
+   "checkedAt": 1798624638153,
    "certDays": 58,
    "uptime": {
     "d1": 100,
@@ -24,7 +24,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 178,
+   "p50": 174,
    "p95": 178
   },
   {
@@ -35,10 +35,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 162,
+   "ms": 147,
    "code": 200,
    "error": null,
-   "checkedAt": 1798598908165,
+   "checkedAt": 1798624638169,
    "certDays": 58,
    "uptime": {
     "d1": 100,
@@ -46,8 +46,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 177,
-   "p95": 193
+   "p50": 162,
+   "p95": 177
   },
   {
    "id": "github",
@@ -57,16 +57,16 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 336,
+   "ms": 132,
    "code": 200,
    "error": null,
-   "checkedAt": 1798598908341,
+   "checkedAt": 1798624638155,
    "certDays": 87,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 98.91304347826086,
-    "d90": 99.4475138121547
+    "d30": 98.9247311827957,
+    "d90": 99.45054945054946
    },
    "p50": 336,
    "p95": 343
@@ -79,18 +79,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 77,
+   "ms": 106,
    "code": 200,
    "error": null,
-   "checkedAt": 1798598908083,
+   "checkedAt": 1798624638131,
    "certDays": 85,
    "uptime": {
     "d1": 100,
     "d7": 93.10344827586206,
-    "d30": 92.3913043478261,
-    "d90": 95.02762430939227
+    "d30": 92.47311827956989,
+    "d90": 95.05494505494505
    },
-   "p50": 133,
+   "p50": 119,
    "p95": 190
   },
   {
@@ -101,10 +101,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 92,
+   "ms": 334,
    "code": 200,
    "error": null,
-   "checkedAt": 1798598908098,
+   "checkedAt": 1798624638360,
    "certDays": 129,
    "uptime": {
     "d1": 100,
@@ -112,8 +112,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 161,
-   "p95": 218
+   "p50": 218,
+   "p95": 334
   },
   {
    "id": "usgs",
@@ -123,10 +123,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 133,
+   "ms": 143,
    "code": 200,
    "error": null,
-   "checkedAt": 1798598908140,
+   "checkedAt": 1798624638171,
    "certDays": 59,
    "uptime": {
     "d1": 100,
@@ -134,7 +134,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 133,
+   "p50": 143,
    "p95": 156
   },
   {
@@ -143,18 +143,18 @@
    "group": "Data sources",
    "url": "https://celestrak.org/",
    "type": "http",
-   "state": "up",
-   "ok": true,
-   "ms": 217,
-   "code": 200,
-   "error": null,
-   "checkedAt": 1798598908224,
-   "certDays": 108,
+   "state": "down",
+   "ok": false,
+   "ms": 10000,
+   "code": 0,
+   "error": "Timeout after 10000 ms",
+   "checkedAt": 1798624660031,
+   "certDays": null,
    "uptime": {
-    "d1": 100,
-    "d7": 93.10344827586206,
-    "d30": 94.56521739130434,
-    "d90": 92.81767955801105
+    "d1": 75,
+    "d7": 89.65517241379311,
+    "d30": 93.54838709677419,
+    "d90": 92.3076923076923
    },
    "p50": 217,
    "p95": 450
@@ -165,18 +165,18 @@
    "group": "Data sources",
    "url": "https://eonet.gsfc.nasa.gov/api/v3/categories",
    "type": "http",
-   "state": "degraded",
+   "state": "up",
    "ok": true,
-   "ms": 12035,
+   "ms": 2547,
    "code": 200,
    "error": null,
-   "checkedAt": 1798598920043,
-   "certDays": 48,
+   "checkedAt": 1798624640577,
+   "certDays": 47,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 96.73913043478261,
-    "d90": 98.34254143646409
+    "d30": 96.7741935483871,
+    "d90": 98.35164835164835
    },
    "p50": 3073,
    "p95": 12035
@@ -189,10 +189,10 @@
    "type": "tcp",
    "state": "up",
    "ok": true,
-   "ms": 10,
+   "ms": 7,
    "code": 0,
    "error": null,
-   "checkedAt": 1798598908019,
+   "checkedAt": 1798624638039,
    "certDays": null,
    "uptime": {
     "d1": 100,
