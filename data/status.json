@@ -2,8 +2,8 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1798686629976,
- "overall": "operational",
+ "generatedAt": 1798713734843,
+ "overall": "degraded",
  "monitors": [
   {
    "id": "argus",
@@ -13,10 +13,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 326,
+   "ms": 154,
    "code": 200,
    "error": null,
-   "checkedAt": 1798686629461,
+   "checkedAt": 1798713720641,
    "certDays": 57,
    "uptime": {
     "d1": 100,
@@ -24,7 +24,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 153,
+   "p50": 154,
    "p95": 326
   },
   {
@@ -35,10 +35,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 237,
+   "ms": 148,
    "code": 200,
    "error": null,
-   "checkedAt": 1798686629451,
+   "checkedAt": 1798713720650,
    "certDays": 57,
    "uptime": {
     "d1": 100,
@@ -46,7 +46,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 147,
+   "p50": 148,
    "p95": 237
   },
   {
@@ -57,16 +57,16 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 174,
+   "ms": 130,
    "code": 200,
    "error": null,
-   "checkedAt": 1798686629389,
+   "checkedAt": 1798713720633,
    "certDays": 86,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 98.93617021276596,
-    "d90": 99.45945945945947
+    "d30": 98.94736842105263,
+    "d90": 99.46236559139786
    },
    "p50": 136,
    "p95": 174
@@ -79,18 +79,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 206,
+   "ms": 113,
    "code": 200,
    "error": null,
-   "checkedAt": 1798686629421,
+   "checkedAt": 1798713720616,
    "certDays": 84,
    "uptime": {
     "d1": 100,
     "d7": 93.10344827586206,
-    "d30": 93.61702127659575,
-    "d90": 95.13513513513514
+    "d30": 93.6842105263158,
+    "d90": 95.16129032258065
    },
-   "p50": 106,
+   "p50": 113,
    "p95": 206
   },
   {
@@ -101,19 +101,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 259,
+   "ms": 135,
    "code": 200,
    "error": null,
-   "checkedAt": 1798686629475,
-   "certDays": 122,
+   "checkedAt": 1798713720640,
+   "certDays": 128,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 259,
-   "p95": 334
+   "p50": 168,
+   "p95": 259
   },
   {
    "id": "usgs",
@@ -123,10 +123,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 201,
+   "ms": 175,
    "code": 200,
    "error": null,
-   "checkedAt": 1798686629417,
+   "checkedAt": 1798713720680,
    "certDays": 58,
    "uptime": {
     "d1": 100,
@@ -134,7 +134,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 143,
+   "p50": 175,
    "p95": 201
   },
   {
@@ -145,18 +145,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 201,
+   "ms": 402,
    "code": 200,
    "error": null,
-   "checkedAt": 1798686629418,
+   "checkedAt": 1798713720908,
    "certDays": 107,
    "uptime": {
-    "d1": 75,
+    "d1": 100,
     "d7": 89.65517241379311,
-    "d30": 93.61702127659575,
-    "d90": 92.43243243243244
+    "d30": 93.6842105263158,
+    "d90": 92.47311827956989
    },
-   "p50": 390,
+   "p50": 402,
    "p95": 799
   },
   {
@@ -165,21 +165,21 @@
    "group": "Data sources",
    "url": "https://eonet.gsfc.nasa.gov/api/v3/categories",
    "type": "http",
-   "state": "up",
+   "state": "degraded",
    "ok": true,
-   "ms": 498,
+   "ms": 14233,
    "code": 200,
    "error": null,
-   "checkedAt": 1798686629716,
-   "certDays": 47,
+   "checkedAt": 1798713734740,
+   "certDays": 46,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 96.80851063829788,
-    "d90": 98.37837837837839
+    "d30": 96.84210526315789,
+    "d90": 98.38709677419355
    },
    "p50": 1990,
-   "p95": 2547
+   "p95": 14233
   },
   {
    "id": "cloudflare-dns",
@@ -189,10 +189,10 @@
    "type": "tcp",
    "state": "up",
    "ok": true,
-   "ms": 8,
+   "ms": 15,
    "code": 0,
    "error": null,
-   "checkedAt": 1798686629226,
+   "checkedAt": 1798713720523,
    "certDays": null,
    "uptime": {
     "d1": 100,
@@ -200,8 +200,8 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 8,
-   "p95": 9
+   "p50": 9,
+   "p95": 15
   }
  ]
 }
