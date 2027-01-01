@@ -2,7 +2,7 @@
  "title": "MNB Research Status",
  "description": "Live status of MNB Research / Abrobot open-source apps and the services they depend on.",
  "url": "https://mnbresearch.github.io/pulseboard/",
- "generatedAt": 1798775971182,
+ "generatedAt": 1798805822294,
  "overall": "operational",
  "monitors": [
   {
@@ -13,10 +13,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 168,
+   "ms": 182,
    "code": 200,
    "error": null,
-   "checkedAt": 1798775970656,
+   "checkedAt": 1798805821646,
    "certDays": 56,
    "uptime": {
     "d1": 100,
@@ -24,7 +24,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 174,
+   "p50": 182,
    "p95": 188
   },
   {
@@ -35,10 +35,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 75,
+   "ms": 164,
    "code": 200,
    "error": null,
-   "checkedAt": 1798775970636,
+   "checkedAt": 1798805821645,
    "certDays": 56,
    "uptime": {
     "d1": 100,
@@ -46,7 +46,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 152,
+   "p50": 164,
    "p95": 181
   },
   {
@@ -57,18 +57,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 83,
+   "ms": 62,
    "code": 200,
    "error": null,
-   "checkedAt": 1798775970645,
+   "checkedAt": 1798805821544,
    "certDays": 85,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 98.95833333333334,
-    "d90": 99.47089947089947
+    "d30": 98.96907216494846,
+    "d90": 99.47368421052632
    },
-   "p50": 130,
+   "p50": 123,
    "p95": 307
   },
   {
@@ -79,19 +79,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 45,
+   "ms": 223,
    "code": 200,
    "error": null,
-   "checkedAt": 1798775970608,
+   "checkedAt": 1798805821706,
    "certDays": 83,
    "uptime": {
     "d1": 100,
     "d7": 93.10344827586206,
-    "d30": 93.75,
-    "d90": 95.23809523809523
+    "d30": 93.81443298969072,
+    "d90": 95.26315789473684
    },
-   "p50": 113,
-   "p95": 158
+   "p50": 158,
+   "p95": 223
   },
   {
    "id": "jsdelivr",
@@ -101,18 +101,18 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 78,
+   "ms": 92,
    "code": 200,
    "error": null,
-   "checkedAt": 1798775970643,
-   "certDays": 127,
+   "checkedAt": 1798805821576,
+   "certDays": 121,
    "uptime": {
     "d1": 100,
     "d7": 100,
     "d30": 100,
     "d90": 100
    },
-   "p50": 135,
+   "p50": 125,
    "p95": 137
   },
   {
@@ -123,10 +123,10 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 89,
+   "ms": 126,
    "code": 200,
    "error": null,
-   "checkedAt": 1798775970655,
+   "checkedAt": 1798805821611,
    "certDays": 57,
    "uptime": {
     "d1": 100,
@@ -134,7 +134,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 175,
+   "p50": 129,
    "p95": 194
   },
   {
@@ -145,19 +145,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 382,
+   "ms": 134,
    "code": 200,
    "error": null,
-   "checkedAt": 1798775970948,
+   "checkedAt": 1798805821620,
    "certDays": 106,
    "uptime": {
     "d1": 100,
     "d7": 93.10344827586206,
-    "d30": 93.75,
-    "d90": 92.5925925925926
+    "d30": 93.81443298969072,
+    "d90": 92.63157894736842
    },
-   "p50": 399,
-   "p95": 402
+   "p50": 382,
+   "p95": 399
   },
   {
    "id": "eonet",
@@ -167,19 +167,19 @@
    "type": "http",
    "state": "up",
    "ok": true,
-   "ms": 206,
+   "ms": 544,
    "code": 200,
    "error": null,
-   "checkedAt": 1798775970774,
-   "certDays": 46,
+   "checkedAt": 1798805822031,
+   "certDays": 45,
    "uptime": {
     "d1": 100,
     "d7": 100,
-    "d30": 96.875,
-    "d90": 98.4126984126984
+    "d30": 96.90721649484536,
+    "d90": 98.42105263157895
    },
-   "p50": 899,
-   "p95": 14233
+   "p50": 544,
+   "p95": 899
   },
   {
    "id": "cloudflare-dns",
@@ -192,7 +192,7 @@
    "ms": 8,
    "code": 0,
    "error": null,
-   "checkedAt": 1798775970577,
+   "checkedAt": 1798805821496,
    "certDays": null,
    "uptime": {
     "d1": 100,
@@ -200,7 +200,7 @@
     "d30": 100,
     "d90": 100
    },
-   "p50": 15,
+   "p50": 8,
    "p95": 19
   }
  ]
